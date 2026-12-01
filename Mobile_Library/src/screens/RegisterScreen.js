@@ -737,10 +737,7 @@ export default function RegisterScreen({ navigation, route }) {
               : 'Fields marked with * are required.'}
         </Text>
         {currentPeriod ? (
-          <View style={styles.periodPill}>
-            <Ionicons name="calendar-outline" size={14} color={BRAND.goldLight} />
-            <Text style={styles.periodPillText}>{isRenewal ? 'Renewing for' : 'Registering for'}: {currentPeriod}</Text>
-          </View>
+          <Text style={styles.headerPeriod}>{isRenewal ? 'Renewing for' : 'Registering for'}: {currentPeriod}</Text>
         ) : null}
       </SafeAreaView>
 
@@ -1325,14 +1322,8 @@ export const styles = StyleSheet.create({
   headerWrap: { backgroundColor: BRAND.deep, paddingHorizontal: 20, paddingBottom: 24, borderBottomLeftRadius: HEADER_RADIUS, borderBottomRightRadius: HEADER_RADIUS, overflow: 'hidden' },
   headerTitle: { color: '#fff', fontSize: 22, fontWeight: '700' },
   headerSub: { color: '#BFD9C2', fontSize: 13, marginTop: 4 },
+  // Which semester they are registering for: plain gold text under the subtitle (no badge, no icon)
   headerPeriod: { color: BRAND.goldLight, fontSize: 12, fontWeight: '700', marginTop: 6 },
-  // Gold-outlined badge in the header: which semester they are registering for
-  periodPill: {
-    flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 6, marginTop: 10,
-    paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999,
-    backgroundColor: 'rgba(240,205,90,0.14)', borderWidth: 1, borderColor: 'rgba(240,205,90,0.45)',
-  },
-  periodPillText: { color: BRAND.goldLight, fontSize: 13, fontWeight: '700' },
   scroll: { flex: 1, marginTop: -16 },
   scrollContent: { padding: 16, paddingBottom: 32 },
 

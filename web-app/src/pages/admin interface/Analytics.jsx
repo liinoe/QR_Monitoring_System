@@ -1115,7 +1115,7 @@ const Analytics = () => {
 
             <Card className="p-6">
               <CardTitle
-                title="Gender Comparison"
+                title="Sex Comparison"
                 note={topGenderEntry ? `${topGenderEntry.name} makes up the most visits ${periodPhrase} · students and faculty` : "No visits yet"}
               />
               <StatBarList
